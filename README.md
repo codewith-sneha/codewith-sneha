@@ -8,7 +8,7 @@
 ### 🙋‍♀️ About Me
 
 - 🎓 Pursuing **MCA at IGDTUW, Delhi** (Rank 5 | NIMCET AIR 226)
-- 💼 1 year experience as **MERN Stack Developer** at Rein Games Pvt. Ltd.
+- 💼 1 year experience as **Game Developer** at Rein Games Pvt. Ltd.
 - 🌱 Currently exploring **AI-integrated web applications** and **Data Structures & Algorithms**
 - 📝 Published researcher — **Bloomsbury** | Best Paper Award at International Conference (RDIAS 2023)
 - 💡 Passionate about building products that solve real problems
